@@ -25,7 +25,7 @@ const SHOTS: Shot[] = [
   { src: "/images/clinic/reception-wide.jpg", time: "10:03", title: "The tooth wall", note: "Open all seven days, from ten in the morning.", focus: "50% 40%" },
   { src: "/images/clinic/lounge-window.jpg", time: "10:08", title: "The waiting lounge", note: "A calm, bright place to wait — rarely for long.", focus: "50% 45%" },
   { src: "/images/doctor/certificate-wall.jpg", time: "10:12", title: "Meet Dr. Nikita", note: "Your orthodontist, in front of the courses she has earned.", focus: "50% 42%" },
-  { src: "/images/clinic/examination.jpg", time: "10:18", title: "The check-up", note: "A careful look before any plan is made.", focus: "45% 40%" },
+  { src: "/images/clinic/check-up.jpg", time: "10:18", title: "The check-up", note: "A careful look before any plan is made.", focus: "40% 50%" },
   { src: "/images/clinic/camera-on-screen.jpg", time: "10:25", title: "On the big screen", note: "The intraoral camera puts your own teeth in front of you.", focus: "55% 42%" },
   { src: "/images/clinic/treatment-chair.jpg", time: "10:35", title: "In treatment", note: "Fifteen-minute tokens mean no one is rushed.", focus: "45% 42%" },
   { src: "/images/clinic/operatory.jpg", time: "10:45", title: "The treatment room", note: "Sterile instruments, one patient at a time.", focus: "45% 45%" },
